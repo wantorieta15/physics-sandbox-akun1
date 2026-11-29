@@ -37,8 +37,9 @@ posisi awalnya), energi kinetik total, fps, dan arah gravitasi.
 
 ## Struktur
 
-- `main.ts` — entri program/v1: menyalin `game/` + `screenshots/` ke `/output`
-  dan menulis `dossier.json` via `vendor/makefun-game.ts`.
+- `main.ts` — entri program/v2 (revisi): memeriksa repo, menyalin `game/` + `screenshots/` ke `/output`,
+  menulis `dossier.json` + `manifest.json` (inventaris sha256) via `vendor/makefun-game.ts`,
+  lalu membangun ulang dossier dari keluaran untuk memeriksa ulang byte-nya.
 - `game/index.html` + `game/style.css` — halaman & tampilan.
 - `game/src/physics.js` — mesin fisika (lingkaran, OBB, SAT, impuls).
 - `game/src/scenes.js` — preset bangunan + adegan tangkapan layar.
