@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bengkel Gravitasi — Physics Sandbox</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="toolbar">
+    <div class="brand">🛠 BENGKEL<br>GRAVITASI</div>
+    <div class="group" id="spawn-group">
+      <span class="glabel">LETAKKAN</span>
+      <button data-spawn="ball" title="Bola kayu (1)">⚽ Bola</button>
+      <button data-spawn="box" title="Kotak kayu (2)">🟧 Kotak</button>
+      <button data-spawn="plank" title="Papan kayu (3)">▬ Papan</button>
+      <button data-spawn="rubber" title="Bola karet super mental (4)">🔴 Karet</button>
+      <button data-spawn="ice" title="Balok es licin (5)">🧊 Es</button>
+      <button data-spawn="steel" title="Bola baja berat (6)">⚫ Baja</button>
+      <button data-spawn="balloon" title="Balon pengangkat (7)">🎈 Balon</button>
+      <button data-spawn="bomb" title="Bom (8)">💣 Bom</button>
+    </div>
+    <div class="group" id="tool-group">
+      <span class="glabel">ALAT</span>
+      <button id="tool-grab" class="active" title="Seret &amp; lempar benda (G)">✋ Pegang</button>
+      <button id="tool-erase" title="Klik benda untuk menghapus (E)">🧽 Hapus</button>
+      <button id="btn-wind" title="Hembusan angin (W)">💨 Angin</button>
+      <button id="btn-flip" title="Balik gravitasi (F)">🔄 Gravitasi</button>
+      <button id="btn-rain" title="Hujan bola (R)">🌧 Hujan</button>
+      <button id="btn-quake" title="Gempa (Q)">🌋 Gempa</button>
+    </div>
+    <div class="group" id="scene-group">
+      <span class="glabel">BANGUNAN SIAP</span>
+      <button data-scene="tower">🏰 Menara</button>
+      <button data-scene="bridge">🌉 Jembatan</button>
+      <button data-scene="domino">🎲 Domino</button>
+      <button data-scene="castle">🧱 Kastil</button>
+      <button data-scene="cart">🛒 Kereta</button>
+      <button data-scene="balloonlift">🎈 Angkat</button>
+    </div>
+    <div class="group" id="sys-group">
+      <span class="glabel">SISTEM</span>
+      <button id="btn-pause" title="Jeda / lanjut (Spasi)">⏸ Jeda</button>
+      <button id="btn-slow" title="Gerak lambat (S)">🐢 Lambat</button>
+      <button id="btn-sound" title="Suara (M)">🔊 Suara</button>
+      <button id="btn-clear" title="Bersihkan semua (C)">🗑 Bersih</button>
+    </div>
+  </div>
+  <div id="hud">
+    <span id="stat-bodies">Benda: 0</span>
+    <span id="stat-fallen">Runtuh: 0</span>
+    <span id="stat-energy">Energi: 0</span>
+    <span id="stat-fps">60 fps</span>
+    <span id="stat-grav">Gravitasi: ⬇ normal</span>
+    <span id="hint">Klik untuk meletakkan • Seret untuk melempar • Roda mouse: ubah ukuran</span>
+  </div>
+  <div id="toast"></div>
+  <div id="help">
+    <b>Cara main:</b> pilih benda di toolbar lalu klik di arena untuk meletakkannya.
+    Seret benda apa pun untuk melempar. Bom meledak saat benturan keras atau diklik.
+    Balon terbang ke atas dan bisa mengangkat kotak. Balik gravitasi (F) dan lihat
+    semua benda jatuh ke langit-langit!
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
